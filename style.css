@@ -872,24 +872,6 @@ svg {
   white-space: nowrap;
 }
 
-.stock-table th:first-child,
-.stock-table td:first-child {
-  position: sticky;
-  left: 0;
-  z-index: 2;
-  background: var(--surface);
-  box-shadow: 2px 0 6px rgba(15, 23, 42, 0.06);
-}
-
-.stock-table thead th:first-child {
-  background: var(--surface-alt);
-  z-index: 4;
-}
-
-.stock-table tbody tr:hover td:first-child {
-  background: #f8fcfb;
-}
-
 .stock-table thead th {
   position: sticky;
   top: 0;
