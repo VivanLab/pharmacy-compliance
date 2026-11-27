@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shree Ram Medical Store (DEMO) | VJ-Sync Software Pharmacy Sample Page</title>
+  <meta name="description" content="Sample public pharmacy compliance page: drug licence, pharmacist details, searchable medicine stock, PTR/PTC hospital view and counter QR.">
+  <meta name="theme-color" content="#0f766e">
+
+  <!-- Open Graph for WhatsApp Sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shree Ram Medical Store (DEMO) — Public Stock &amp; Compliance Page">
+  <meta property="og:description" content="Sample UP FSDA compliant pharmacy page with searchable medicine stock, pharmacist registration and counter QR.">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630/0f766e/ffffff?text=Shree+Ram+Medical+Store+DEMO">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Visible DEMO Ribbon -->
+  <div class="demo-ribbon">
+    DEMO / Sample data — This is a sample pharmacy compliance page
+  </div>
+
+  <!-- Top Bar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="demo.html" class="brand">
+        <span class="brand-mark">SR</span>
+        <span>Shree Ram Medical Store</span>
+      </a>
+      <nav class="nav-links" aria-label="Demo navigation">
+        <a href="index.html">&larr; Back to Home</a>
+        <a href="https://wa.me/918059882099?text=FSDA%20website%20chahiye" data-wa-text="FSDA website chahiye" target="_blank" rel="noopener" class="nav-cta">Book Yours</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Pharmacy Header & Pharmacist Card -->
+    <section class="demo-header-grid" aria-label="Pharmacy and Pharmacist Details">
+      <div class="card">
+        <h1 class="pharmacy-title">Shree Ram Medical Store (DEMO)</h1>
+        <ul class="meta-list">
+          <li><strong>Drug Licence No.:</strong> UP-LKO-20B-XXXXX / 21B-XXXXX</li>
+          <li><strong>Licence Holder:</strong> Rajesh Kumar Sharma (Sample Name)</li>
+          <li><strong>Address:</strong> Shop No. 12, Near District Hospital Gate, Gomti Nagar, Lucknow, UP - 226010</li>
+          <li><strong>Timings:</strong> 8:00 AM – 10:30 PM (Open Daily)</li>
+        </ul>
+        <div class="action-row">
+          <a href="tel:+910000000000" class="btn btn-outline btn-sm">&#128222; Call (Demo)</a>
+          <a href="https://wa.me/918059882099?text=Medicine%20availability%20inquiry" data-wa-text="Medicine availability inquiry" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm">&#128172; WhatsApp</a>
+          <a href="https://maps.google.com/?q=Gomti+Nagar+Lucknow" target="_blank" rel="noopener" class="btn btn-outline btn-sm">&#128205; Google Maps</a>
+        </div>
+      </div>
+
+      <div class="card pharmacist-card">
+        <div class="pharmacist-top">
+          <div class="avatar-box" aria-hidden="true">
+            <!-- Placeholder Avatar SVG -->
+            <svg viewBox="0 0 64 64" width="68" height="68" xmlns="http://www.w3.org/2000/svg">
+              <rect width="64" height="64" fill="#e6f4f1"/>
+              <circle cx="32" cy="24" r="12" fill="#0f766e"/>
+              <path d="M12 56c0-11 9-18 20-18s20 7 20 18" fill="#0f766e"/>
+            </svg>
+          </div>
+          <div>
+            <div style="font-size:0.82rem;font-weight:700;color:#0f766e;text-transform:uppercase;">Registered Pharmacist</div>
+            <div style="font-size:1.1rem;font-weight:800;">Amit Verma (Demo)</div>
+            <div style="font-size:0.92rem;color:#475569;"><strong>Reg. No.:</strong> UPPC-REG-XXXXX</div>
+          </div>
+        </div>
+        <div style="font-size:0.85rem;color:#475569;">
+          Dispensed only against a valid prescription under the supervision of a registered pharmacist.
+        </div>
+        <div style="font-size:0.82rem;color:#0f766e;font-weight:600;">
+          Actual page will show pharmacist's photo.
+        </div>
+      </div>
+    </section>
+
+    <!-- Status Bar & Update History -->
+    <section aria-label="Medicine Stock List">
+      <div class="status-bar">
+        <div class="status-meta-group">
+          <span class="updated-badge">&#128197; Stock last updated: 27 Nov 2026</span>
+          <div class="update-history-box" aria-label="Update history">
+            <strong>Update history:</strong> 27 Nov 2026 &bull; 20 Nov 2026 &bull; 13 Nov 2026
+          </div>
+        </div>
+      </div>
+
+      <h2 style="margin:0 0 6px;font-size:1.2rem;color:#115e59;">Pharmacy Stock &amp; Price List</h2>
+      <p class="fsda-order-line">
+        As per UP FSDA order (1 Oct 2026): purchase price (PTR), sale price (PTC) and MRP shown for every medicine.
+      </p>
+
+      <!-- Search Box -->
+      <div class="search-wrap">
+        <input type="search" id="stockSearch" class="search-input" placeholder="Search by medicine, generic name, or manufacturer (e.g. Dolo, Paracetamol, Cipla)..." aria-label="Search medicines">
+        <span id="stockCount" class="stock-count">28 / 28 medicines</span>
+      </div>
+
+      <!-- Stock Table -->
+      <div class="table-wrap">
+        <table id="stockTable" class="stock-table">
+          <thead>
+            <tr>
+              <th>Medicine/Brand</th>
+              <th>Generic Name</th>
+              <th>Manufacturer</th>
+              <th>Pack</th>
+              <th>Batch No.</th>
+              <th>Expiry</th>
+              <th>Qty</th>
+              <th>PTR (Purchase Price)</th>
+              <th>PTC (Sale Price)</th>
+              <th>MRP</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody id="stockBody">
+            <!-- Populated by script.js -->
+          </tbody>
+        </table>
+        <div id="emptyState" class="empty-state">
+          No matching medicines found. Please try another search term.
+        </div>
+      </div>
+    </section>
+
+    <!-- QR Code Section -->
+    <section class="card qr-card" aria-label="Counter QR Code">
+      <div id="qrCodeBox" class="qr-box"></div>
+      <div style="flex:1 1 240px;">
+        <h2 style="margin:0 0 6px;font-size:1.2rem;">Display at Counter (QR Code)</h2>
+        <p style="margin:0 0 8px;color:#475569;font-size:0.95rem;">
+          Print and display this QR code at the pharmacy counter so customers and inspectors can scan and view live stock and licence details anytime.
+        </p>
+        <div id="qrUrlText" class="qr-url"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">Powered by VJ-Sync Software</div>
+        <a href="index.html" style="color:#5eead4;font-weight:700;">&larr; Back to Home</a>
+      </div>
+      <p class="footer-disclaimer">
+        This is a DEMO page. All store details, licence numbers, pharmacist info, prices, and stock entries shown here are sample data only.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Lightweight QRCode.js from CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="script.js"></script>
+</body>
+</html>
