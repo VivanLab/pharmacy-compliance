@@ -42,6 +42,7 @@ body {
   line-height: 1.6;
   color: var(--text);
   background: var(--bg);
+  overflow-x: clip;
 }
 
 a {
@@ -135,10 +136,26 @@ svg {
   padding: 8px 14px !important;
   border-radius: 8px;
   font-size: 0.9rem;
+  white-space: nowrap;
 }
 
 .nav-cta:hover {
   background: var(--teal-dark);
+}
+
+.nav-demo {
+  background: var(--teal-light);
+  color: var(--teal-dark) !important;
+  border: 1.5px solid var(--teal);
+  padding: 7px 12px !important;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.nav-demo:hover {
+  background: #99f6e4;
 }
 
 @media (max-width: 600px) {
@@ -198,6 +215,42 @@ svg {
 
 .btn-outline:hover {
   background: var(--surface-alt);
+}
+
+.btn-demo-highlight {
+  background: var(--teal-light);
+  color: var(--teal-dark);
+  border: 2px solid var(--teal);
+  box-shadow: 0 3px 12px rgba(15, 118, 110, 0.16);
+}
+
+.btn-demo-highlight:hover {
+  background: #99f6e4;
+}
+
+.demo-banner {
+  margin-top: 22px;
+  background: linear-gradient(135deg, #f0fdfa 0%, #ccfbf1 100%);
+  border: 2px solid var(--teal);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.demo-banner h3 {
+  margin: 0 0 4px;
+  font-size: 1.12rem;
+  color: var(--teal-dark);
+}
+
+.demo-banner p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: var(--text);
 }
 
 .btn-sm {
@@ -847,14 +900,49 @@ svg {
 }
 
 /* Stock Table */
+.scroll-hint {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
 .table-wrap {
   width: 100%;
   max-height: 68vh;
   overflow: auto;
+  -webkit-overflow-scrolling: touch;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
+}
+
+@media (max-width: 767px) {
+  .table-wrap {
+    max-height: none;
+    overflow-x: auto;
+    overflow-y: visible;
+    touch-action: pan-x pan-y;
+  }
+  .stock-table thead th {
+    position: static;
+  }
+  .stock-table {
+    font-size: 13px;
+  }
+  .stock-table th,
+  .stock-table td {
+    padding: 8px 10px;
+  }
+  .brand {
+    font-size: 0.96rem;
+  }
+  .brand-mark {
+    width: 28px;
+    height: 28px;
+    font-size: 0.85rem;
+  }
 }
 
 .stock-table {
